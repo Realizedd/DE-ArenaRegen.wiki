@@ -2,7 +2,7 @@ Welcome to the wiki of [[Duels Extension] ArenaRegen](https://www.spigotmc.org/r
 
 # Installation
 1. Install [Duels](https://www.spigotmc.org/resources/duels.20171/) if you haven't already.
-2. [Purchase the extension jar file.](https://www.spigotmc.org/resources/duels-extension-arenaregen.59686/))
+2. [Purchase the extension jar file.](https://www.spigotmc.org/resources/duels-extension-arenaregen.59686/)
 3. Stop your server.
 4. Drop the file in plugins/Duels/extensions/ folder.
 5. Start your server.
