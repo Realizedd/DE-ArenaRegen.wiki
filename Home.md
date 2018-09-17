@@ -16,4 +16,5 @@ Tutorial Video: (Update URL)
 | --- | --- |
 | **/duels ar create [arena]** | Creates and assigns a reset zone to the arena. |
 | **/duels ar delete [arena]** | Removes an existing reset zone from the arena. |
+| **/duels ar reset [arena]** | Resets an existing reset zone for the arena. |
 | **/duels ar list** | Lists loaded reset zones. |
